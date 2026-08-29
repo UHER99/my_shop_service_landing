@@ -1,0 +1,66 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_uses",
+  "info": {
+    "singularName": "about-us",
+    "pluralName": "about-uses",
+    "displayName": "about us"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "iamge": {
+      "type": "media",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "customField",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "customField": "plugin::better-blocks.better-blocks",
+      "options": {
+        "detailsStyle": "github",
+        "disableDefaultColors": true,
+        "customColorsPresets": "Black:#000000\nWhite:#FFFFFF\nGray:#808080\nRed:#FF0000\nBlue:#0000FF\nGreen:#008000\nYellow:#FFC107\nOrange:#FF7A00\nPurple:#8B5CF6\nPink:#EC4899"
+      }
+    },
+    "team_title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "Tean_dev": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.team-dev",
+      "repeatable": true
+    }
+  }
+}

@@ -15,11 +15,14 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
+    "@k11k/strapi-plugin-better-blocks": "^0.22.1",
     "@strapi/database": "5.52.2",
     "@strapi/plugin-cloud": "5.52.2",
+    "@strapi/plugin-color-picker": "^5.52.2",
     "@strapi/plugin-users-permissions": "5.52.2",
     "@strapi/strapi": "5.52.2",
     "better-sqlite3": "12.8.0",
+    "pg": "^8.23.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.30.3",
