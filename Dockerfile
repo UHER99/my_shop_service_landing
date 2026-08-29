@@ -34,7 +34,10 @@ ENV NODE_ENV=production \
     ENCRYPTION_KEY=build-placeholder \
     DATABASE_CLIENT=postgres
 
-RUN npm run build \
+# --max-old-space-size limits Node's heap so it doesn't OOM-crash on
+# memory-constrained build hosts (e.g. 1-2GB RAM droplets). Swap covers the
+# rest of what npm/webpack need during the admin panel build.
+RUN NODE_OPTIONS="--max-old-space-size=1536" npm run build \
     && npm prune --omit=dev \
     && npm cache clean --force \
     && rm -rf node_modules/better-sqlite3 \
