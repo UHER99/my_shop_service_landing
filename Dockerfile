@@ -14,7 +14,7 @@ RUN apk add --no-cache \
     nasm \
     vips-dev
 WORKDIR /opt/app
-COPY package.json package-lock.json ./
+COPY package.json package-lock.json .npmrc ./
 RUN npm ci
 
 FROM node:20-alpine AS build
