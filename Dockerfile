@@ -54,6 +54,8 @@ ENV NODE_ENV=production \
     PORT=1337
 
 COPY --from=build --chown=node:node /opt/app/package.json ./
+COPY --from=build --chown=node:node /opt/app/server.js ./
+COPY --from=build --chown=node:node /opt/app/tsconfig.json ./
 COPY --from=build --chown=node:node /opt/app/node_modules ./node_modules
 COPY --from=build --chown=node:node /opt/app/public ./public
 # Compiled output: dist/config, dist/src, dist/build (admin panel), plus the
