@@ -63,8 +63,8 @@ COPY --from=build --chown=node:node /opt/app/public ./public
 # `strapi start` expects.
 COPY --from=build --chown=node:node /opt/app/dist ./dist
 
-RUN mkdir -p /opt/app/public/uploads /opt/app/.tmp \
-    && chown -R node:node /opt/app/public/uploads /opt/app/.tmp
+RUN mkdir -p /opt/app/public/uploads /opt/app/.tmp /opt/app/database/migrations \
+    && chown -R node:node /opt/app/public/uploads /opt/app/.tmp /opt/app/database
 
 USER node
 EXPOSE 1337
